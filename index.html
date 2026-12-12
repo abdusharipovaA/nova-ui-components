@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>NOVA UI — Client Components Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top"><span class="brand-mark">N</span><span>NOVA UI<small>COMPONENT SYSTEM</small></span></a>
+      <div class="side-label">LIBRARY</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="active" href="#tokens"><span>◈</span> Design tokens</a>
+        <a href="#buttons"><span>▣</span> Buttons</a>
+        <a href="#forms"><span>⌑</span> Form elements</a>
+        <a href="#feedback"><span>◉</span> Feedback</a>
+        <a href="#cards"><span>▤</span> Cards</a>
+        <a href="#patterns"><span>▦</span> Patterns</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Design system v1.0<small>Built for people, made to scale.</small></div>
+    </aside>
+
+    <main class="main-content" id="top">
+      <header class="topbar">
+        <div><span class="eyebrow">DESIGN SYSTEM / 01</span><h1>Component library</h1></div>
+        <div class="top-actions"><span class="version-pill">v1.0.0</span><button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">☼</button></div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy"><span class="eyebrow">A CONSISTENT DESIGN LANGUAGE</span><h2>Small pieces.<br><em>Better experiences.</em></h2><p>NOVA UI — mahsulot interfeyslarini tez, izchil va qulay yaratish uchun qayta ishlatiladigan komponentlar kutubxonasi.</p><a class="button button-primary" href="#buttons">Explore components <span>↘</span></a></div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-cube">N<span>✦</span></div><div class="float-chip chip-a">Aa</div><div class="float-chip chip-b">◈</div><div class="float-chip chip-c">⌘</div></div>
+      </section>
+
+      <section class="section" id="tokens">
+        <div class="section-heading"><div><span class="eyebrow">FOUNDATION / 01</span><h2>Design tokens</h2><p>Interfeysning asosiy vizual qarorlari.</p></div><span class="section-index">01 — 06</span></div>
+        <div class="token-grid">
+          <article class="panel token-panel"><h3>Color palette</h3><p class="helper">Ranglar ma'no va vazifasiga ko‘ra guruhlangan.</p><div class="swatch-list">
+            <div class="swatch-row"><span class="swatch primary-swatch"></span><span>Primary</span><code>#8B7CFF</code></div>
+            <div class="swatch-row"><span class="swatch secondary-swatch"></span><span>Secondary</span><code>#35C6B0</code></div>
+            <div class="swatch-row"><span class="swatch success-swatch"></span><span>Success</span><code>#32C48D</code></div>
+            <div class="swatch-row"><span class="swatch warning-swatch"></span><span>Warning</span><code>#F4B860</code></div>
+            <div class="swatch-row"><span class="swatch danger-swatch"></span><span>Danger</span><code>#F07186</code></div>
+            <div class="swatch-row"><span class="swatch neutral-swatch"></span><span>Surface</span><code>#171F33</code></div>
+          </div></article>
+          <article class="panel token-panel"><h3>Typography</h3><p class="helper">Space Grotesk — sarlavha; DM Sans — asosiy matn.</p><div class="type-sample"><span class="type-meta">DISPLAY / 36</span><strong class="type-display">Design boldly.</strong></div><div class="type-sample"><span class="type-meta">HEADING / 22</span><strong class="type-heading">Clear hierarchy</strong></div><div class="type-sample"><span class="type-meta">BODY / 14</span><span>Readable text for everyday product experiences.</span></div><div class="type-sample"><span class="type-meta">CAPTION / 11</span><small class="muted">Helpful details and supporting labels.</small></div></article>
+          <article class="panel token-panel"><h3>Spacing scale</h3><p class="helper">4px asosidagi izchil masofalar.</p><div class="space-list"><div><span>4</span><i style="width:4px"></i></div><div><span>8</span><i style="width:8px"></i></div><div><span>12</span><i style="width:12px"></i></div><div><span>16</span><i style="width:16px"></i></div><div><span>24</span><i style="width:24px"></i></div><div><span>32</span><i style="width:32px"></i></div><div><span>48</span><i style="width:48px"></i></div></div></article>
+          <article class="panel token-panel"><h3>Shape & elevation</h3><p class="helper">Radius va soya komponentlarga chuqurlik beradi.</p><div class="shape-row"><div class="shape-demo radius-sm">8</div><div class="shape-demo radius-md">14</div><div class="shape-demo radius-lg">22</div><div class="shape-demo radius-pill">Pill</div></div><div class="elevation-demo">Soft elevation <small>0 12px 32px / 18%</small></div></article>
+        </div>
+      </section>
+
+      <section class="section" id="buttons">
+        <div class="section-heading"><div><span class="eyebrow">ACTIONS / 02</span><h2>Buttons</h2><p>Asosiy amallarni aniq ko‘rsatadigan tugmalar.</p></div><span class="section-index">02 — 06</span></div>
+        <article class="panel component-panel"><div class="component-title"><div><h3>Button variants</h3><p class="helper">Primary, secondary, outline, ghost va danger.</p></div><span class="component-tag">COMPONENT / BUTTON</span></div>
+          <div class="demo-row"><button class="button button-primary">Primary action <span>↗</span></button><button class="button button-secondary">Secondary</button><button class="button button-outline">Outline</button><button class="button button-ghost">Ghost</button><button class="button button-danger">Delete</button></div>
+          <div class="demo-row"><button class="button button-primary button-sm">Small</button><button class="button button-primary">Default size</button><button class="button button-primary button-lg">Large button</button><button class="button button-primary" disabled>Disabled</button></div>
+          <p class="usage-note"><b>Qo‘llash:</b> Button foydalanuvchini asosiy yoki ikkilamchi amalni bajarishga yo‘naltiradi. Har bir ekranda asosiy amal vizual jihatdan ajralib turishi kerak.</p>
+        </article>
+      </section>
+
+      <section class="section" id="forms">
+        <div class="section-heading"><div><span class="eyebrow">INPUT / 03</span><h2>Form elements</h2><p>Ma'lumot kiritish va tanlash uchun boshqaruv elementlari.</p></div><span class="section-index">03 — 06</span></div>
+        <div class="two-column">
+          <article class="panel component-panel"><div class="component-title"><div><h3>Input states</h3><p class="helper">Default, focus, filled, error va disabled.</p></div><span class="component-tag">COMPONENT / INPUT</span></div>
+            <form id="demoForm" novalidate>
+              <label class="field-label" for="nameInput">Full name <span>*</span></label><input class="text-input" id="nameInput" name="name" placeholder="Masalan, Oygul Abdu..." required minlength="3" aria-describedby="nameHelp nameError"><small class="field-help" id="nameHelp">Ism kamida 3 ta belgidan iborat bo‘lsin.</small><small class="field-error" id="nameError">Iltimos, kamida 3 ta belgi kiriting.</small>
+              <label class="field-label" for="emailInput">Email address <span>*</span></label><input class="text-input" id="emailInput" name="email" type="email" placeholder="you@example.com" required aria-describedby="emailError"><small class="field-error" id="emailError">To‘g‘ri email manzil kiriting.</small>
+              <label class="field-label" for="disabledInput">Disabled input</label><input class="text-input" id="disabledInput" placeholder="This field is disabled" disabled>
+              <button class="button button-primary form-submit" type="submit">Validate form <span>→</span></button><p class="form-result" id="formResult" role="status" aria-live="polite"></p>
+            </form>
+            <p class="usage-note"><b>Qo‘llash:</b> Label input maqsadini bildiradi. Xatolikda `aria-invalid="true"` qo‘yiladi va tushunarli xabar ko‘rsatiladi.</p>
+          </article>
+          <article class="panel component-panel"><div class="component-title"><div><h3>Checkbox & toggle</h3><p class="helper">Mustaqil tanlov va yoqish/o‘chirish.</p></div><span class="component-tag">COMPONENT / SELECTION</span></div>
+            <label class="check-line"><input type="checkbox" checked><span class="custom-check"></span><span>Weekly product updates</span></label>
+            <label class="check-line"><input type="checkbox"><span class="custom-check"></span><span>New feature announcements</span></label>
+            <label class="check-line disabled-choice"><input type="checkbox" disabled><span class="custom-check"></span><span>Unavailable option</span></label>
+            <div class="toggle-line"><div><b>Dark appearance</b><small>Interfeys mavzusini almashtirish</small></div><label class="switch"><input type="checkbox" id="themeSwitch" checked><span class="switch-track"></span></label></div>
+            <div class="toggle-line"><div><b>Email notifications</b><small>Yangi xabarlar haqida bildirish</small></div><label class="switch"><input type="checkbox" checked><span class="switch-track"></span></label></div>
+            <p class="usage-note"><b>Qo‘llash:</b> Checkbox bir yoki bir nechta variantni tanlash uchun; toggle esa sozlamani darhol yoqish yoki o‘chirish uchun ishlatiladi.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="feedback">
+        <div class="section-heading"><div><span class="eyebrow">COMMUNICATION / 04</span><h2>Feedback components</h2><p>Holat, natija va muhim xabarlarni ko‘rsatish.</p></div><span class="section-index">04 — 06</span></div>
+        <article class="panel component-panel"><div class="component-title"><div><h3>Badges</h3><p class="helper">Kichik status yorliqlari — 3 tur.</p></div><span class="component-tag">COMPONENT / BADGE</span></div>
+          <div class="demo-row"><span class="badge badge-success">● Active</span><span class="badge badge-warning">◷ Pending</span><span class="badge badge-danger">● Overdue</span><span class="badge badge-neutral">Draft</span></div>
+          <p class="usage-note"><b>Qo‘llash:</b> Badge obyektning qisqa holatini ko‘rsatadi. Yorliq matni ixcham va tushunarli bo‘lishi kerak.</p>
+        </article>
+        <article class="panel component-panel"><div class="component-title"><div><h3>Alerts</h3><p class="helper">Success, info, warning va error — 4 tur. Yopish tugmasi ishlaydi.</p></div><span class="component-tag">COMPONENT / ALERT</span></div>
+          <div class="alert-list">
+            <div class="alert alert-success" role="status"><span class="alert-icon">✓</span><div><b>Changes saved</b><p>Ma'lumotlaringiz muvaffaqiyatli saqlandi.</p></div><button class="alert-close" aria-label="Close alert">×</button></div>
+            <div class="alert alert-info" role="status"><span class="alert-icon">i</span><div><b>New update available</b><p>Yangi imkoniyatlar bilan tanishib chiqing.</p></div><button class="alert-close" aria-label="Close alert">×</button></div>
+            <div class="alert alert-warning" role="status"><span class="alert-icon">!</span><div><b>Storage almost full</b><p>Saqlash joyingizni tekshirish vaqti keldi.</p></div><button class="alert-close" aria-label="Close alert">×</button></div>
+            <div class="alert alert-error" role="alert"><span class="alert-icon">!</span><div><b>Something went wrong</b><p>Amal bajarilmadi. Qayta urinib ko‘ring.</p></div><button class="alert-close" aria-label="Close alert">×</button></div>
+          </div>
+          <p class="usage-note"><b>Qo‘llash:</b> Alert foydalanuvchiga tizim holati haqida xabar beradi. Xabar turi rang, ikonka va matn bilan birgalikda ifodalanadi.</p>
+        </article>
+      </section>
+
+      <section class="section" id="cards">
+        <div class="section-heading"><div><span class="eyebrow">CONTENT / 05</span><h2>Cards</h2><p>Kontentni tartibli va qayta ishlatiladigan shaklda taqdim etish.</p></div><span class="section-index">05 — 06</span></div>
+        <div class="card-grid">
+          <article class="product-card"><div class="product-art"><span class="product-orb"></span><span class="product-label">NOVA / AUDIO</span><span class="product-symbol">◖</span></div><div class="product-body"><div class="product-top"><span class="badge badge-success">Bestseller</span><span class="rating">★ 4.9</span></div><h3>Studio Headphones</h3><p>Everyday listening, elevated with clarity and comfort.</p><div class="product-bottom"><strong>$129.00</strong><button class="button button-primary button-sm">View details ↗</button></div></div></article>
+          <article class="info-card"><div class="info-icon">✦</div><span class="eyebrow">WORKSPACE / 02</span><h3>One system.<br>Many possibilities.</h3><p>Komponentlarni qayta ishlatish dizayn va ishlab chiqish jarayonini tezlashtiradi.</p><a href="#patterns" class="text-link">Explore patterns →</a></article>
+          <article class="metric-card"><span class="eyebrow">COMPONENT COVERAGE</span><strong>24<span>+</span></strong><p>Reusable building blocks</p><div class="metric-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Built to grow with your product</small></article>
+        </div>
+        <p class="usage-note standalone-note"><b>Qo‘llash:</b> Card o‘zaro bog‘liq ma'lumotlarni bitta vizual konteynerga jamlaydi. Mahsulot, xizmat yoki statistikani ko‘rsatishda ishlatiladi.</p>
+      </section>
+
+      <section class="section" id="patterns">
+        <div class="section-heading"><div><span class="eyebrow">COMPOSITION / 06</span><h2>Molecules & organisms</h2><p>Kichik komponentlar birlashib, murakkab interfeys qismlarini hosil qiladi.</p></div><span class="section-index">06 — 06</span></div>
+        <div class="two-column">
+          <article class="panel component-panel"><div class="component-title"><div><h3>Molecule / Search bar</h3><p class="helper">Input + icon button + filter badge.</p></div><span class="component-tag">MOLECULE</span></div><div class="search-molecule"><span>⌕</span><input aria-label="Search components" placeholder="Search components..."><span class="search-shortcut">⌘ K</span><button class="button button-primary button-sm" type="button">Search</button></div><p class="usage-note"><b>Qo‘llash:</b> Qidiruv molekulasi foydalanuvchiga kutubxona ichidan kerakli komponentni tez topishga yordam beradi.</p></article>
+          <article class="panel component-panel"><div class="component-title"><div><h3>Organism / Product card</h3><p class="helper">Image + badge + title + description + price + button.</p></div><span class="component-tag">ORGANISM</span></div><div class="mini-product"><div class="mini-product-art">◈</div><div class="mini-product-copy"><span class="badge badge-success">Available</span><b>Essential UI Kit</b><small>Complete interface starter pack</small><strong>$49.00</strong></div><button class="button button-outline button-sm">Open</button></div><p class="usage-note"><b>Qo‘llash:</b> Organism bir nechta molekula va atomlardan tuzilgan mustaqil interfeys bo‘lagi. Mahsulot yoki xizmat kartasi sifatida ishlatiladi.</p></article>
+        </div>
+      </section>
+      <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">N</span><span>NOVA UI<small>COMPONENT SYSTEM</small></span></a><span>Designed with consistency in mind · 2026</span><a href="#top" class="text-link">Back to top ↑</a></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
